@@ -48,7 +48,7 @@ defmodule Plattensammlung.MixProject do
   defp deps do
     [
       {:hammer, "~> 7.4"},
-      {:peep, "~> 5.0"},
+      {:peep, "~> 6.0"},
       {:opentelemetry, "~> 1.7"},
       {:opentelemetry_api, "~> 1.4"},
       {:opentelemetry_exporter, "~> 1.10"},
