@@ -8,7 +8,7 @@
 # Same configuration as on the NAS, from deploy/observability/
 services:
   db:
-    image: docker.io/library/postgres:18
+    image: docker.io/library/postgres:19
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
