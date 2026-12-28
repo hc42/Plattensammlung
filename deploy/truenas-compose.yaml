@@ -33,7 +33,7 @@ services:
       retries: 3
 
   db:
-    image: postgres:18
+    image: postgres:19
     restart: unless-stopped
     # POSTGRES_PASSWORD and POSTGRES_DB (see db.env.example)
     env_file:
